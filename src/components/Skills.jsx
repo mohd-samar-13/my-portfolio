@@ -66,10 +66,10 @@ const Skills = () => {
                 <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
                   <div>
                     {/* Category accent bar (colored indicator) */}
-                    <div
-                      className={`mb-3 h-1.5 w-16 rounded-full bg-linear-to-r ${style.accent}`}
-                    />
-                    {/* Category title heading (Frontend, Backend, etc.) */}
+                    <div/>
+                      
+                    
+                     {/* Category title heading (Frontend, Backend, etc.) */}
                     <h3 className="text-2xl font-bold text-white">
                       {category.title}
                     </h3>
@@ -105,7 +105,7 @@ const Skills = () => {
                           {skill.name}
                         </p>
                         {/* Proficiency progress bar (colored) */}
-                        <div className="mt-2 h-1.5 w-full max-w-28 overflow-hidden rounded-full bg-white/10">
+                        <div>
                           <div
                             className={`h-full rounded-full bg-linear-to-r ${style.accent}`}
                           />

@@ -58,7 +58,6 @@ function Navbar() {
     { id: "contact", label: "Contact" },
   ];
 
-  // Navbar background on scroll
   useEffect(() => {
     const handleScroll = () => {
       setIsScrolled(window.scrollY > 50);
@@ -71,7 +70,6 @@ function Navbar() {
     };
   }, []);
 
-  // Menu item click
   const handleMenuItemClick = (sectionId) => {
     setActiveSection(sectionId);
     setIsOpen(false);
@@ -86,7 +84,6 @@ function Navbar() {
   };
 
   return (
-    // Main navigation bar with sticky positioning
     <nav
       className={`fixed top-0 left-0 z-50 w-full transition-all duration-300 ${
         isScrolled
@@ -94,31 +91,20 @@ function Navbar() {
           : "bg-black/30 backdrop-blur-md"
       }`}
     >
-      {/* Navbar container with logo and navigation items */}
       <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-5">
-        {/* === LOGO SECTION === */}
         <button
           onClick={() => handleMenuItemClick("home")}
-          className="text-xl sm:text-2xl font-bold tracking-wide"
+          className="text-xl sm:text-2xl font-bold tracking-wide cursor-pointer"
         >
           <span className="text-black">&lt;</span>
-
-          <span className="text-white">Murshal</span>
-
+          <span className="text-white">Mohd</span>
           <span className="text-black">/</span>
-
-          <span className="text-white">Raza</span>
-
+          <span className="text-white">Samar</span>
           <span className="text-black">/</span>
-
-          <span className="text-white">Khan</span>
-
           <span className="text-black">&gt;</span>
         </button>
 
-        {/* === DESKTOP NAVIGATION MENU === */}
         <div className="hidden md:flex items-center gap-8">
-          {/* Navigation links */}
           <ul className="flex items-center gap-8">
             {menuItems.map((item) => {
               const isActive = activeSection === item.id;
@@ -127,13 +113,11 @@ function Navbar() {
                 <li key={item.id}>
                   <button
                     onClick={() => handleMenuItemClick(item.id)}
-                    className={`relative text-base font-medium transition-all duration-300 hover:text-cyan-400 hover:scale-105 ${
+                    className={`relative text-base font-medium transition-all duration-300 hover:text-cyan-400 hover:scale-105 cursor-pointer ${
                       isActive ? "text-cyan-400" : "text-white"
                     }`}
                   >
                     {item.label}
-
-                    {/* Active underline indicator for current page */}
                     <span
                       className={`absolute -bottom-2 left-0 h-0.5 rounded-full bg-cyan-400 transition-all duration-300 ${
                         isActive ? "w-full" : "w-0"
@@ -145,21 +129,17 @@ function Navbar() {
             })}
           </ul>
 
-          {/* === SOCIAL MEDIA ICONS (Desktop) === */}
           <div className="flex items-center gap-5">
-            {/* GitHub Icon Link */}
             <a
-              href="https://github.com/khan-raza72"
+              href="https://github.com/mohd-samar-13"
               target="_blank"
               rel="noopener noreferrer"
               className="text-white transition-all duration-300 hover:text-cyan-400 hover:scale-110"
             >
               <GitHubIcon />
             </a>
-
-            {/* LinkedIn Icon Link */}
             <a
-              href="https://linkedin.com"
+              href="https://www.linkedin.com/in/mohd-samar-94a70127b"
               target="_blank"
               rel="noopener noreferrer"
               className="text-white transition-all duration-300 hover:text-cyan-400 hover:scale-110"
@@ -169,19 +149,16 @@ function Navbar() {
           </div>
         </div>
 
-        {/* === MOBILE MENU TOGGLE BUTTON === */}
         <button
           onClick={() => setIsOpen(!isOpen)}
-          className="block md:hidden text-cyan-400"
+          className="block md:hidden text-cyan-400 cursor-pointer"
         >
           {isOpen ? <CloseIcon /> : <MenuIcon />}
         </button>
       </div>
 
-      {/* === MOBILE DROPDOWN MENU === */}
       {isOpen && (
         <div className="md:hidden border-t border-white/10 bg-[#050414]/95 backdrop-blur-md">
-          {/* Mobile navigation links list */}
           <ul className="flex flex-col items-center gap-6 py-6">
             {menuItems.map((item) => {
               const isActive = activeSection === item.id;
@@ -190,7 +167,7 @@ function Navbar() {
                 <li key={item.id}>
                   <button
                     onClick={() => handleMenuItemClick(item.id)}
-                    className={`text-lg font-medium transition-all duration-300 hover:text-cyan-400 ${
+                    className={`text-lg font-medium transition-all duration-300 hover:text-cyan-400 cursor-pointer ${
                       isActive ? "text-cyan-400" : "text-white"
                     }`}
                   >
@@ -200,30 +177,20 @@ function Navbar() {
               );
             })}
 
-            {/* === SOCIAL MEDIA ICONS (Mobile) === */}
-            <li
-              className={`flex items-center gap-6 transition-all duration-500 ease-in-out ${
-                isOpen
-                  ? "translate-y-0 scale-100 opacity-100"
-                  : "-translate-y-4 scale-95 opacity-0"
-              }`}
-            >
-              {/* GitHub Icon Link (Mobile) */}
+            <li className="flex items-center gap-6">
               <a
-                href="https://github.com/khan-raza72"
+                href="https://github.com/mohd-samar-13"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-white transition-all duration-300 ease-in-out hover:scale-125 hover:text-cyan-400 hover:drop-shadow-[0_0_12px_rgba(34,211,238,0.8)]"
+                className="text-white hover:text-cyan-400"
               >
                 <GitHubIcon />
               </a>
-
-              {/* LinkedIn Icon Link (Mobile) */}
               <a
-                href="https://linkedin.com"
+                href="https://www.linkedin.com/in/mohd-samar-94a70127b"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-white transition-all duration-300 ease-in-out hover:scale-125 hover:text-cyan-400 hover:drop-shadow-[0_0_12px_rgba(34,211,238,0.8)]"
+                className="text-white hover:text-cyan-400"
               >
                 <LinkedInIcon />
               </a>

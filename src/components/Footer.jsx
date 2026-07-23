@@ -55,17 +55,17 @@ function Footer() {
   const socialLinks = [
     {
       label: "GitHub",
-      href: "https://github.com/khan-raza72",
+      href: "https://github.com/mohd-samar-13",
       icon: GitHubIcon,
     },
     {
       label: "LinkedIn",
-      href: "https://linkedin.com",
+      href: "https://www.linkedin.com/in/mohd-samar-94a70127b",
       icon: LinkedInIcon,
     },
     {
       label: "Email",
-      href: "mailto:mursalrazakhan786@gmail.com",
+      href: "mailto:mr.samar300@gmail.com",
       icon: MailIcon,
     },
   ];
@@ -79,7 +79,7 @@ function Footer() {
           {/* === SECTION 1: BRAND & DESCRIPTION === */}
           <div className="flex flex-col justify-start">
             {/* Brand/Logo heading */}
-            <h3 className="text-lg font-bold text-white">Murshal Raza Khan</h3>
+            <h3 className="text-lg font-bold text-white">Mohd Samar</h3>
 
             {/* Professional title */}
             <p className="mt-2 text-sm font-semibold text-cyan-300">
@@ -96,10 +96,10 @@ function Footer() {
             <div className="mt-4 flex items-center gap-2">
               <MailIcon className="h-5 w-5 text-cyan-400" />
               <a
-                href="mailto:mursalrazakhan786@gmail.com"
+                href="mailto:mr.samar300@gmail.com"
                 className="text-sm text-gray-300 hover:text-cyan-300 transition duration-300"
               >
-                mursalrazakhan786@gmail.com
+                mr.samar300@gmail.com
               </a>
             </div>
           </div>
@@ -162,7 +162,7 @@ function Footer() {
         <div className="mt-8 flex flex-col items-center justify-between gap-4 sm:flex-row">
           {/* Copyright text */}
           <p className="text-center text-sm text-gray-400 sm:text-left">
-            © {currentYear} Murshal Raza Khan. All rights reserved.
+            © {currentYear} Mohd Samar. All rights reserved.
           </p>
 
           {/* Additional credits */}

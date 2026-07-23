@@ -40,14 +40,14 @@ const WhatsAppIcon = () => (
   </svg>
 );
 
-const InstagramIcon = () => (
+const LinkedInIcon = () => (
   <svg
     className="h-8 w-8"
     viewBox="0 0 24 24"
     fill="currentColor"
     aria-hidden="true"
   >
-    <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zM5.838 12a6.162 6.162 0 1 1 12.324 0 6.162 6.162 0 0 1-12.324 0zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm4.965-10.322a1.44 1.44 0 1 1 2.881.001 1.44 1.44 0 0 1-2.881-.001z" />
+    <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
   </svg>
 );
 
@@ -68,8 +68,8 @@ function Contact() {
     {
       id: 1,
       label: "Email",
-      value: "mursalrazakhan786@gmail.com",
-      href: "mailto:mursalrazakhan786@gmail.com",
+      value: "mr.samar300@gmail.com",
+      href: "mailto:mr.samar300@gmail.com",
       icon: EmailIcon,
       color: "from-blue-500 to-cyan-500",
       description: "Send me an email",
@@ -77,8 +77,8 @@ function Contact() {
     {
       id: 2,
       label: "Phone",
-      value: "8470822729",
-      href: "tel:+918470822729",
+      value: "8081952192",
+      href: "tel:+918081952192",
       icon: PhoneIcon,
       color: "from-green-500 to-emerald-500",
       description: "Call me directly",
@@ -86,26 +86,26 @@ function Contact() {
     {
       id: 3,
       label: "WhatsApp",
-      value: "8470822729",
-      href: "https://wa.me/918470822729?text=Hello%20Murshal",
+      value: "8081952192",
+      href: "https://wa.me/918081952192?text=Hello%20Samar",
       icon: WhatsAppIcon,
       color: "from-green-400 to-green-600",
       description: "Message on WhatsApp",
     },
     {
       id: 4,
-      label: "Instagram",
-      value: "fullstack_raza72",
-      href: "https://instagram.com/raza_pathan_72",
-      icon: InstagramIcon,
-      color: "from-pink-500 to-rose-500",
-      description: "Follow on Instagram",
+      label: "LinkedIn",
+      value: "LinkedIn Profile",
+      href: "https://www.linkedin.com/in/mohd-samar-94a70127b",
+      icon: LinkedInIcon,
+      color: "from-blue-500 to-cyan-500",
+      description: "Connect on LinkedIn",
     },
     {
       id: 5,
       label: "GitHub",
-      value: "khan-raza72",
-      href: "https://github.com/khan-raza72",
+      value: "mohd-samar-13",
+      href: "https://github.com/mohd-samar-13",
       icon: GitHubIcon,
       color: "from-gray-700 to-gray-900",
       description: "Check my repositories",
@@ -210,7 +210,7 @@ function Contact() {
         {/* === QUICK INFO SECTION === */}
         <div className="mt-16 rounded-lg border border-white/10 bg-linear-to-r from-purple-900/20 to-cyan-900/20 p-8 backdrop-blur transition duration-500 hover:border-cyan-300/40 hover:from-purple-900/30 hover:to-cyan-900/30">
           {/* Quick info heading */}
-          <h3 className="text-lg font-bold text-white">💡 Quick Info</h3>
+          <h3 className="text-lg font-bold text-white"> Quick Info</h3>
 
           {/* Quick info description */}
           <p className="mt-3 text-gray-300">

@@ -22,8 +22,8 @@ const secondaryEducation = [
     id: 2,
     class: "10th Grade",
     board: " (UP Board)",
-    percentage: "86.83%",
-    year: "2021",
+    percentage: "78.83%",
+    year: "2020",
     description:
       "Successfully completed 10th grade with strong academic performance across all subjects.",
   },
@@ -31,8 +31,8 @@ const secondaryEducation = [
     id: 3,
     class: "12th Grade",
     board: "(UP Board)",
-    percentage: "82.83%",
-    year: "2023",
+    percentage: "80.4%",
+    year: "2022",
     description:
       "Completed 12th grade with excellent results, building foundation for higher education.",
   },
