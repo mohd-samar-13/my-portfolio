@@ -46,7 +46,7 @@ const Hero = () => {
           </p>
 
           <a
-            href="https://drive.google.com/file/d/13xCcoKzwYNonmTbh1_cD6erHQFCWUywr/view?usp=sharing"
+            href="https://drive.google.com/file/d/1hCuBOcly5XmCtBLAx73x8YYIi-TLKP-R/view?usp=sharing"
             target="_blank"
             rel="noopener noreferrer"
             className="mt-8 rounded-full bg-gradient-to-r from-purple-500 to-cyan-500 px-6 py-3 text-lg font-bold text-white transition-all duration-300 hover:scale-105 inline-block"
